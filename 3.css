@@ -1,0 +1,50 @@
+/* Configuração do corpo da página */
+body {
+    background-color: #010a18;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Estilização do Cartão (Container) */
+.cartao {
+    background-color: #120f0f;
+    width: 350px;
+    padding: 25px;
+    border: 1px solid #0a0303;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Títulos */
+h1 {
+    color: #265da5;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+h2 {
+    color: 
+    #5f6368;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Parágrafos */
+p {
+    color: #c5680b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Imagem adaptável dentro do cartão */
+img {
+    border-radius: 4px;
+    margin-top: 15px;
+    max-width: 100%;
+    height: auto;
+}
